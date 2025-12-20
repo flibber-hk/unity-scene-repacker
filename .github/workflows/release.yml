@@ -60,7 +60,6 @@ jobs:
         with:
           repository: jakobhellermann/TypeTreeGeneratorAPI
           submodules: true
-          ref: wip
           path: TypeTreeGeneratorAPI
       - name: Publish TypeTreeGeneratorAPI with dotnet
         run: dotnet publish TypeTreeGeneratorAPI/TypeTreeGeneratorAPI -o out --runtime ${{ matrix.rid }} -p:EnableAssetRipper=false -p:EnableAssetStudio=false -p:EnableAssetsTools=true -p:EnableIL2CPP=false
