@@ -39,11 +39,11 @@ jobs:
             rid: win-x64
             manylinux: ""
           # MacOS
-          - runner: macos-13
+          - runner: macos-15-intel
             target: x86_64
             rid: osx-x64
             manylinux: ""
-          - runner: macos-14
+          - runner: macos-15
             target: aarch64
             rid: osx-arm64
             manylinux: ""
